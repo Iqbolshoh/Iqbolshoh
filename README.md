@@ -74,12 +74,12 @@ With 5+ years of experience, I specialize in building seamless, user-centric dig
 [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqbolshoh/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998776030033)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998776030033)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh_777)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_777)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Iqbolshoh_777)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
 
 </div>
 
@@ -192,7 +192,7 @@ With 5+ years of experience, I specialize in building seamless, user-centric dig
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=iqbolshoh&show_icons=true&theme=radical" alt="GitHub Stats" width="100%">
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=iqbolshoh&show_icons=true&theme=radical" alt="GitHub Stats" width="100%">
 
 ## 🏆 GitHub Trophy
 
@@ -202,23 +202,31 @@ With 5+ years of experience, I specialize in building seamless, user-centric dig
 
 <div style="display: flex; justify-content: space-between; align-items: center;">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iqbolshoh&layout=compact&theme=radical" alt="Coding Stats" width="47.5%">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=iqbolshoh&layout=compact&theme=radical" alt="Top Languages" width="50%">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iqbolshoh&layout=compact&theme=radical" alt="Top Languages" width="50%">
 </div>
 
 ## 🚀 Top Repositories
 
-<a href="https://github.com/Iqbolshoh/laravel-business-website">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=Iqbolshoh&repo=laravel-business-website&theme=radical" alt="Laravel Business Website" width="49%">
-</a>
+| Project | What it is | Stars |
+| --- | --- | :-: |
+| [**🛒 PHP MySQL Marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | A dynamic marketplace platform — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-mysql-marketplace?style=flat-square&color=FFD700) |
+| [**💬 PHP Social Messenger**](https://github.com/Iqbolshoh/php-social-messenger) | A real-time chat application — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-social-messenger?style=flat-square&color=FFD700) |
+| [**🏢 PHP Business Website**](https://github.com/Iqbolshoh/php-business-website) | A clean, responsive business website — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-business-website?style=flat-square&color=FFD700) |
+| [**🎨 PHP Admin Panel**](https://github.com/Iqbolshoh/php-admin-panel) | A lightweight, customizable admin dashboard in pure PHP | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-admin-panel?style=flat-square&color=FFD700) |
+| [**🎓 PHP Education Management**](https://github.com/Iqbolshoh/php-education-management) | Courses, students and teachers for schools and colleges | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-education-management?style=flat-square&color=FFD700) |
+| [**🚀 Laravel Business Website**](https://github.com/Iqbolshoh/laravel-business-website) | A business website and admin panel built with Laravel | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/laravel-business-website?style=flat-square&color=FFD700) |
 
-<a href="https://github.com/Iqbolshoh/php-mysql-marketplace">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=iqbolshoh&repo=php-mysql-marketplace&theme=radical" alt="Top Repositories" width="49%">
-</a>
+## 🎮 Browser Games
 
-<a href="https://github.com/Iqbolshoh/php-social-messenger">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=Iqbolshoh&repo=php-social-messenger&theme=radical" alt="PHP Social Messenger" width="49%">
-</a>
+Small educational games in plain HTML, CSS and JavaScript — no build step, three interface languages (UZ / RU / EN), screenshots in every README.
 
-<a href="https://github.com/Iqbolshoh/php-test-platform">
-    <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/pin/?username=Iqbolshoh&repo=php-test-platform&theme=radical" alt="PHP Test Platform" width="49%">
-</a>
+| Game | What it teaches | Stars |
+| --- | --- | :-: |
+| [**⌨️ Typing Trainer**](https://github.com/Iqbolshoh/js-typing-trainer) | Ten-finger touch typing, Latin and Cyrillic, on-screen keyboard and hands | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-typing-trainer?style=flat-square&color=FFD700) |
+| [**🏎️ Race**](https://github.com/Iqbolshoh/js-race-game) | A typing race through a night city — type the word, dodge the barrier | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-race-game?style=flat-square&color=FFD700) |
+| [**🤖 Robot Path**](https://github.com/Iqbolshoh/js-robot-puzzle) | Program a robot with blocks and loops; a solver rates every level | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-robot-puzzle?style=flat-square&color=FFD700) |
+| [**🔢 Binary Code**](https://github.com/Iqbolshoh/js-binary-game) | Build numbers from bits against the clock | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-binary-game?style=flat-square&color=FFD700) |
+| [**🕵️ Code Detective**](https://github.com/Iqbolshoh/js-code-detective) | What does this Python print? 36 verified questions | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-code-detective?style=flat-square&color=FFD700) |
+| [**🎮 XO Game**](https://github.com/Iqbolshoh/javascript-xo-game) | Tic-Tac-Toe against a computer that never misses a win | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/javascript-xo-game?style=flat-square&color=FFD700) |
+
+<p align="center"><i>⭐ If you find a project useful, a star helps others find it too.</i></p>
