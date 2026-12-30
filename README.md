@@ -209,12 +209,12 @@ With 5+ years of experience, I specialize in building seamless, user-centric dig
 
 | Project | What it is | Stars |
 | --- | --- | :-: |
-| [**🛒 PHP MySQL Marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | A dynamic marketplace platform — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-mysql-marketplace?style=flat-square&color=FFD700) |
+| [**🛒 PHP MySQL Marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | Accounts, products, search, cart and orders — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-mysql-marketplace?style=flat-square&color=FFD700) |
 | [**💬 PHP Social Messenger**](https://github.com/Iqbolshoh/php-social-messenger) | A real-time chat application — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-social-messenger?style=flat-square&color=FFD700) |
-| [**🏢 PHP Business Website**](https://github.com/Iqbolshoh/php-business-website) | A clean, responsive business website — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-business-website?style=flat-square&color=FFD700) |
+| [**🏢 PHP Business Website**](https://github.com/Iqbolshoh/php-business-website) | A responsive business website with an admin panel — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-business-website?style=flat-square&color=FFD700) |
 | [**🎨 PHP Admin Panel**](https://github.com/Iqbolshoh/php-admin-panel) | A lightweight, customizable admin dashboard in pure PHP | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-admin-panel?style=flat-square&color=FFD700) |
 | [**🎓 PHP Education Management**](https://github.com/Iqbolshoh/php-education-management) | Courses, students and teachers for schools and colleges | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-education-management?style=flat-square&color=FFD700) |
-| [**🚀 Laravel Business Website**](https://github.com/Iqbolshoh/laravel-business-website) | A business website and admin panel built with Laravel | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/laravel-business-website?style=flat-square&color=FFD700) |
+| [**🚀 Laravel Business Website**](https://github.com/Iqbolshoh/laravel-business-website) | A business website built with Laravel | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/laravel-business-website?style=flat-square&color=FFD700) |
 
 ## 🎮 Browser Games
 
