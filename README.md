@@ -1,70 +1,31 @@
 <p align="center">
-  <img src="./images/banner.png" alt="Iqbolshoh Ilhomjonov Banner" width="100%"/>
+  <img src="./images/banner.png" alt="Hello! I'm Iqbolshoh, full-stack developer" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=FF5733&center=true&vCenter=true&width=1000&height=80&lines=Full-Stack+Developer+from+Samarkand;Software+Engineer;Web+Developer+and+Mentor" alt="Typing SVG" />
+  <a href="https://iqbolshoh.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=70A5FD&center=true&vCenter=true&width=640&height=50&lines=Full-stack+developer+from+Samarkand;PHP+%26+Laravel+%C2%B7+JavaScript+%26+React;Telegram+bots+and+Mini+Apps;Shipping+real+products+to+production" alt="Full-stack developer from Samarkand · PHP & Laravel · JavaScript & React · Telegram bots"/></a>
 </p>
 
-<div align="center">
-✨ I'm <strong>Iqbolshoh Ilhomjonov</strong>, a passionate Full-Stack Developer and Software Engineering graduate of Samarkand State University, from the legendary city of <strong>Samarkand, Uzbekistan</strong>.
-With 5+ years of experience, I specialize in building seamless, user-centric digital experiences — blending creativity and clean code. 🚀
-</div>
+<h3 align="center">👋 Hi, I'm Iqbolshoh Ilhomjonov</h3>
 
 <p align="center">
-  <img src="./images/iqbolshoh-1.jpg" alt="Iqbolshoh photo 1" width="30%"/>
-  <img src="./images/iqbolshoh-5.jpg" alt="Iqbolshoh photo 2" width="30%"/>
-  <img src="./images/iqbolshoh-3.jpg" alt="Iqbolshoh photo 3" width="30%"/>
+  🧑‍💻 Full-stack developer from Samarkand, Uzbekistan 🇺🇿<br/>
+  🐘 PHP &amp; Laravel &nbsp;·&nbsp; ⚛️ JavaScript &amp; React &nbsp;·&nbsp; 🤖 Telegram bots &amp; Mini Apps
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/48/000000/marker.png" width="40" alt="Location Icon"/><br/>
-      <strong>Location</strong><br/>
-      Samarkand, Uzbekistan
-    </td>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/48/000000/graduation-cap.png" width="40" alt="Education Icon"/><br/>
-      <strong>Education</strong><br/>
-      Graduate<br/>Samarkand State University
-    </td>
-    <td align="center">
-      <img src="https://img.icons8.com/fluency/48/000000/code.png" width="40" alt="Profession Icon"/><br/>
-      <strong>Profession</strong><br/>
-      Full-Stack Developer
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://iqbolshoh.uz"><img src="https://img.shields.io/badge/iqbolshoh.uz-70A5FD?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://github.com/Iqbolshoh?tab=followers"><img src="https://img.shields.io/github/followers/Iqbolshoh?label=Followers&style=flat-square&logo=github&color=1a1b27" alt="GitHub followers"/></a>
+</p>
 
-## 🗣️ Languages I Speak
+## 🙋‍♂️ About Me
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="./images/tajikistan-flag.png" width="32" alt="Tajikistan Flag">
-        <p><strong>Tajik</strong></p>
-      </td>
-      <td align="center">
-        <img src="./images/iran-flag.png" width="32" alt="Iran Flag">
-        <p><strong>Persian</strong></p>
-      </td>
-      <td align="center">
-        <img src="./images/uzbekistan-flag.png" width="32" alt="Uzbekistan Flag">
-        <p><strong>Uzbek</strong></p>
-      </td>
-      <td align="center">
-        <img src="./images/russia-flag.png" width="32" alt="Russia Flag">
-        <p><strong>Russian</strong></p>
-      </td>
-      <td align="center">
-        <img src="./images/united-kingdom-flag.png" width="32" alt="UK Flag">
-        <p><strong>English</strong></p>
-      </td>
-    </tr>
-  </table>
-</div>
+- 🎓 Software Engineering graduate of **Samarkand State University**, building for the web for 5+ years.
+- 🏗 I build and run products end to end: Laravel back ends, React and Vite front ends, Telegram bots and Mini Apps, Linux and Nginx servers.
+- 🧑‍🏫 I teach programming, so I build learning tools too: the **ALGOR** online judge and typing and coding games for kids.
+- 🚀 Right now I'm growing the **Vexa** product family and **ALGOR**.
+- 🌍 I speak Uzbek, Tajik, Persian, Russian and English.
+- 💬 Ask me about Laravel, Telegram bots, or getting a product live on a small budget.
 
 ## 📬 Connect with Me
 💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
@@ -82,47 +43,6 @@ With 5+ years of experience, I specialize in building seamless, user-centric dig
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
 
 </div>
-
-## 🏆 Programming Ratings
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://codeforces.com/profile/Iqbolshoh_777" target="_blank" title="Visit Codeforces Profile">
-          <img src="https://img.shields.io/badge/Codeforces-%231F8ACB.svg?style=for-the-badge&logo=codeforces&logoColor=white"
-               height="40" alt="Codeforces Profile Badge" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.codewars.com/users/Iqbolshoh_777" target="_blank" title="Visit Codewars Profile">
-          <img src="https://img.shields.io/badge/Codewars-%23AD2C27.svg?style=for-the-badge&logo=codewars&logoColor=white"
-               height="40" alt="Codewars Profile Badge" />
-        </a>
-      </td>
-      <td>
-        <a href="https://leetcode.com/u/Iqbolshoh_777/" target="_blank" title="Visit LeetCode Profile">
-          <img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=for-the-badge&logo=leetcode&logoColor=white"
-               height="40" alt="LeetCode Profile Badge" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.hackerrank.com/iqbolshoh" target="_blank" title="Visit HackerRank Profile">
-          <img src="https://img.shields.io/badge/HackerRank-%232EC866.svg?style=for-the-badge&logo=hackerrank&logoColor=white"
-               height="40" alt="HackerRank Profile Badge" />
-        </a>
-      </td>
-      <td>
-        <a href="https://atcoder.jp/users/Iqbolshoh_777" target="_blank" title="Visit AtCoder Profile">
-          <img src="https://img.shields.io/badge/AtCoder-%230099CC.svg?style=for-the-badge&logo=atcoder&logoColor=white"
-               height="40" alt="AtCoder Profile Badge" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
 
 ## 🚀 Technologies
 
