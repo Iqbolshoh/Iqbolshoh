@@ -100,7 +100,8 @@ Real products, live in production. Click and try them.
 <p align="center"><sub>Every repository update ships as its own pull request.</sub></p>
 
 ## 📬 Connect with Me
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
+
+💬 Happy to talk about tech, products and new ideas. Reach me on any of these:
 
 <div align="center">
 
@@ -115,3 +116,5 @@ Real products, live in production. Click and try them.
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
 
 </div>
+
+<p align="center">⭐ If a project here helps you, give it a star, and <a href="https://github.com/Iqbolshoh">follow me</a> for new ones.</p>
