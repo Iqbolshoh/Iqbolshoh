@@ -63,7 +63,7 @@ Real products, live in production. Click and try them.
 | 🏎️ [**js-race-game**](https://github.com/Iqbolshoh/js-race-game) | Night-city typing race: type the word to jump the barrier, speed follows your WPM | [▶️](https://itfast.uz/games/race) |
 | 🕵️ [**js-code-detective**](https://github.com/Iqbolshoh/js-code-detective) | Read the Python, predict the output: 36 verified snippets in 8 levels | [▶️](https://itfast.uz/games/code) |
 | 🐍 [**react-native-snake-game**](https://github.com/Iqbolshoh/react-native-snake-game) | Snake for iOS and Android: combos, power-ups, achievements and a shop. React Native + Expo | |
-| 📐 [**project-desmos-ai**](https://github.com/Iqbolshoh/project-desmos-ai) | AI SAT Math tutor: step-by-step solutions with live Desmos graphs. Laravel + Tailwind | |
+| 📐 [**laravel-desmos-tutor**](https://github.com/Iqbolshoh/laravel-desmos-tutor) | AI SAT Math tutor: step-by-step solutions with live Desmos graphs. Laravel + Tailwind | |
 
 <p align="center"><a href="https://github.com/Iqbolshoh?tab=repositories">📂 See all repositories →</a></p>
 
