@@ -48,7 +48,7 @@ Real products, live in production. Click and try them.
 | 🧠 [**ALGOR**](https://algor.uz) | Online judge for Uzbekistan: problem archive, ICPC-style contests, 1v1 duels, C++ / C# / Python / Java |
 | ⚡ [**itfast.uz**](https://itfast.uz) | IT learning centre: website, admin panel, exams and browser games for students |
 | 🎨 [**templates.uz**](https://templates.uz) | 435+ ready website templates, plus websites, Telegram bots and mobile apps to order |
-| 🌈 [**happychild.uz**](https://happychild.uz) | Kindergarten website and CRM for Happy Child in Samarkand |
+| 🧸 [**happychild.uz**](https://happychild.uz) | Kindergarten website and CRM for Happy Child in Samarkand |
 | 🇬🇧 [**VEXA English**](https://english.iqbolshoh.uz) | English learning: words, irregular verbs, US/UK pronunciation, flashcards and games |
 | 💡 [**startups.iqbolshoh.uz**](https://startups.iqbolshoh.uz) | My working startups, each told as a short pitch: problem, solution, result |
 
