@@ -27,6 +27,46 @@
 - 🌍 I speak Uzbek, Tajik, Persian, Russian and English.
 - 💬 Ask me about Laravel, Telegram bots, or getting a product live on a small budget.
 
+## 🚀 Featured Products
+
+Real products, live in production. Click and try them.
+
+### 🧩 Vexa products
+
+| Product | What it does |
+| --- | --- |
+| 🎓 [**Vexa CRM**](https://crm.vexa.uz) | CRM for learning centres: groups, timetable, lesson-block payments and a Telegram bot for students |
+| 🎉 [**rent.vexa.uz**](https://rent.vexa.uz) | Rental business software for party and event items: online catalogue, orders, stock and a Telegram bot |
+| 🪑 [**erp.vexa.uz**](https://erp.vexa.uz) | ERP and storefront for a made-to-order furniture workshop |
+| 🧸 [**Kids Vexa**](https://kids.vexa.uz) | Kindergarten website and CRM with a Telegram bot for parents |
+| 🍔 [**Café Freddo**](https://cafe.vexa.uz) | Food ordering in Telegram: bot, Mini App and kitchen print stations |
+
+### 🌐 Platforms
+
+| Product | What it does |
+| --- | --- |
+| 🧠 [**ALGOR**](https://algor.uz) | Online judge for Uzbekistan: problem archive, ICPC-style contests, 1v1 duels, C++ / C# / Python / Java |
+| ⚡ [**itfast.uz**](https://itfast.uz) | IT learning centre: website, admin panel, exams and browser games for students |
+| 🎨 [**templates.uz**](https://templates.uz) | 435+ ready website templates, plus websites, Telegram bots and mobile apps to order |
+| 🌈 [**happychild.uz**](https://happychild.uz) | Kindergarten website and CRM for Happy Child in Samarkand |
+| 🇬🇧 [**VEXA English**](https://english.iqbolshoh.uz) | English learning: words, irregular verbs, US/UK pronunciation, flashcards and games |
+| 💡 [**startups.iqbolshoh.uz**](https://startups.iqbolshoh.uz) | My working startups, each told as a short pitch: problem, solution, result |
+
+## 🌟 Open-Source Highlights
+
+| Repository | What it is | Demo |
+| --- | --- | :-: |
+| 🛒 [**php-mysql-marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | Multi-role online store: catalog, wishlist, cart, seller and admin panels. PHP + MySQL | |
+| 💬 [**php-social-messenger**](https://github.com/Iqbolshoh/php-social-messenger) | One-to-one chat: live user search, edit and delete messages, blocking. PHP + MySQL + AJAX | |
+| ⌨️ [**js-typing-trainer**](https://github.com/Iqbolshoh/js-typing-trainer) | Ten-finger typing trainer for Latin and Cyrillic with keyboard hints and finger guides | [▶️](https://itfast.uz/games/latin) |
+| 🤖 [**js-robot-puzzle**](https://github.com/Iqbolshoh/js-robot-puzzle) | Block-coding game: program a robot to the flag, with loops and a shortest-path solver | [▶️](https://itfast.uz/games/robot) |
+| 🏎️ [**js-race-game**](https://github.com/Iqbolshoh/js-race-game) | Night-city typing race: type the word to jump the barrier, speed follows your WPM | [▶️](https://itfast.uz/games/race) |
+| 🕵️ [**js-code-detective**](https://github.com/Iqbolshoh/js-code-detective) | Read the Python, predict the output: 36 verified snippets in 8 levels | [▶️](https://itfast.uz/games/code) |
+| 🐍 [**react-native-snake-game**](https://github.com/Iqbolshoh/react-native-snake-game) | Snake for iOS and Android: combos, power-ups, achievements and a shop. React Native + Expo | |
+| 📐 [**project-desmos-ai**](https://github.com/Iqbolshoh/project-desmos-ai) | AI SAT Math tutor: step-by-step solutions with live Desmos graphs. Laravel + Tailwind | |
+
+<p align="center"><a href="https://github.com/Iqbolshoh?tab=repositories">📂 See all repositories →</a></p>
+
 ## 📬 Connect with Me
 💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
@@ -124,29 +164,3 @@
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iqbolshoh&layout=compact&theme=radical" alt="Coding Stats" width="47.5%">
     <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iqbolshoh&layout=compact&theme=radical" alt="Top Languages" width="50%">
 </div>
-
-## 🚀 Top Repositories
-
-| Project | What it is | Stars |
-| --- | --- | :-: |
-| [**🛒 PHP MySQL Marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | Accounts, products, search, cart and orders — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-mysql-marketplace?style=flat-square&color=FFD700) |
-| [**💬 PHP Social Messenger**](https://github.com/Iqbolshoh/php-social-messenger) | A real-time chat application — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-social-messenger?style=flat-square&color=FFD700) |
-| [**🏢 PHP Business Website**](https://github.com/Iqbolshoh/php-business-website) | A responsive business website with an admin panel — PHP + MySQL | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-business-website?style=flat-square&color=FFD700) |
-| [**🎨 PHP Admin Panel**](https://github.com/Iqbolshoh/php-admin-panel) | A lightweight, customizable admin dashboard in pure PHP | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-admin-panel?style=flat-square&color=FFD700) |
-| [**🎓 PHP Education Management**](https://github.com/Iqbolshoh/php-education-management) | Courses, students and teachers for schools and colleges | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/php-education-management?style=flat-square&color=FFD700) |
-| [**🚀 Laravel Business Website**](https://github.com/Iqbolshoh/laravel-business-website) | A business website built with Laravel | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/laravel-business-website?style=flat-square&color=FFD700) |
-
-## 🎮 Browser Games
-
-Small educational games in plain HTML, CSS and JavaScript — no build step, three interface languages (UZ / RU / EN), screenshots in every README.
-
-| Game | What it teaches | Stars |
-| --- | --- | :-: |
-| [**⌨️ Typing Trainer**](https://github.com/Iqbolshoh/js-typing-trainer) | Ten-finger touch typing, Latin and Cyrillic, on-screen keyboard and hands | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-typing-trainer?style=flat-square&color=FFD700) |
-| [**🏎️ Race**](https://github.com/Iqbolshoh/js-race-game) | A typing race through a night city — type the word, dodge the barrier | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-race-game?style=flat-square&color=FFD700) |
-| [**🤖 Robot Path**](https://github.com/Iqbolshoh/js-robot-puzzle) | Program a robot with blocks and loops; a solver rates every level | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-robot-puzzle?style=flat-square&color=FFD700) |
-| [**🔢 Binary Code**](https://github.com/Iqbolshoh/js-binary-game) | Build numbers from bits against the clock | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-binary-game?style=flat-square&color=FFD700) |
-| [**🕵️ Code Detective**](https://github.com/Iqbolshoh/js-code-detective) | What does this Python print? 36 verified questions | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/js-code-detective?style=flat-square&color=FFD700) |
-| [**🎮 XO Game**](https://github.com/Iqbolshoh/javascript-xo-game) | Tic-Tac-Toe against a computer that never misses a win | ![Stars](https://img.shields.io/github/stars/Iqbolshoh/javascript-xo-game?style=flat-square&color=FFD700) |
-
-<p align="center"><i>⭐ If you find a project useful, a star helps others find it too.</i></p>
