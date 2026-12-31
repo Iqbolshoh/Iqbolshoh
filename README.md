@@ -58,10 +58,10 @@ Real products, live in production. Click and try them.
 | --- | --- | :-: |
 | 🛒 [**php-mysql-marketplace**](https://github.com/Iqbolshoh/php-mysql-marketplace) | Multi-role online store: catalog, wishlist, cart, seller and admin panels. PHP + MySQL | |
 | 💬 [**php-social-messenger**](https://github.com/Iqbolshoh/php-social-messenger) | One-to-one chat: live user search, edit and delete messages, blocking. PHP + MySQL + AJAX | |
-| ⌨️ [**js-typing-trainer**](https://github.com/Iqbolshoh/js-typing-trainer) | Ten-finger typing trainer for Latin and Cyrillic with keyboard hints and finger guides | [▶️](https://itfast.uz/games/latin) |
-| 🤖 [**js-robot-puzzle**](https://github.com/Iqbolshoh/js-robot-puzzle) | Block-coding game: program a robot to the flag, with loops and a shortest-path solver | [▶️](https://itfast.uz/games/robot) |
-| 🏎️ [**js-race-game**](https://github.com/Iqbolshoh/js-race-game) | Night-city typing race: type the word to jump the barrier, speed follows your WPM | [▶️](https://itfast.uz/games/race) |
-| 🕵️ [**js-code-detective**](https://github.com/Iqbolshoh/js-code-detective) | Read the Python, predict the output: 36 verified snippets in 8 levels | [▶️](https://itfast.uz/games/code) |
+| ⌨️ [**javascript-typing-trainer**](https://github.com/Iqbolshoh/javascript-typing-trainer) | Ten-finger typing trainer for Latin and Cyrillic with keyboard hints and finger guides | [▶️](https://itfast.uz/games/latin) |
+| 🤖 [**javascript-robot-puzzle**](https://github.com/Iqbolshoh/javascript-robot-puzzle) | Block-coding game: program a robot to the flag, with loops and a shortest-path solver | [▶️](https://itfast.uz/games/robot) |
+| 🏎️ [**javascript-race-game**](https://github.com/Iqbolshoh/javascript-race-game) | Night-city typing race: type the word to jump the barrier, speed follows your WPM | [▶️](https://itfast.uz/games/race) |
+| 🕵️ [**javascript-code-detective**](https://github.com/Iqbolshoh/javascript-code-detective) | Read the Python, predict the output: 36 verified snippets in 8 levels | [▶️](https://itfast.uz/games/code) |
 | 🐍 [**react-native-snake-game**](https://github.com/Iqbolshoh/react-native-snake-game) | Snake for iOS and Android: combos, power-ups, achievements and a shop. React Native + Expo | |
 | 📐 [**laravel-desmos-tutor**](https://github.com/Iqbolshoh/laravel-desmos-tutor) | AI SAT Math tutor: step-by-step solutions with live Desmos graphs. Laravel + Tailwind | |
 
