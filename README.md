@@ -67,6 +67,38 @@ Real products, live in production. Click and try them.
 
 <p align="center"><a href="https://github.com/Iqbolshoh?tab=repositories">📂 See all repositories →</a></p>
 
+## 🛠 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,vite,html,css,tailwind,bootstrap,mysql,postgres,redis,nginx,linux,git,github,python,java,cpp&perline=10" alt="PHP, Laravel, JavaScript, TypeScript, React, Vite, HTML, CSS, Tailwind, Bootstrap, MySQL, PostgreSQL, Redis, Nginx, Linux, Git, GitHub, Python, Java, C++"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots"/>
+  <img src="https://img.shields.io/badge/Mini_Apps-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Mini Apps"/>
+  <img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge" alt="Filament"/>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+</p>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=iqbolshoh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&hide=contribs&disable_animations=true" alt="Iqbolshoh's GitHub stats" width="49%"/>
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iqbolshoh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=hack&disable_animations=true" alt="Top languages" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=iqbolshoh&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub contribution streak" width="80%"/>
+</p>
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  🦈 <b>Pull Shark ×2</b> &nbsp;·&nbsp; ⚡ <b>Quickdraw</b> &nbsp;·&nbsp; 🤠 <b>YOLO</b> &nbsp;·&nbsp; ⭐ <b>Starstruck</b>
+</p>
+<p align="center"><sub>Every repository update ships as its own pull request.</sub></p>
+
 ## 📬 Connect with Me
 💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
@@ -82,85 +114,4 @@ Real products, live in production. Click and try them.
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
 
-</div>
-
-## 🚀 Technologies
-
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
----
-
-### 🎨 Frontend Technologies
-![HTML](https://img.shields.io/badge/HTML-%23F06529.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
----
-
-### 📚 Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-%232c3e50.svg?style=for-the-badge&logo=vue.js&logoColor=%234FC08D)
-
----
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-
----
-
-### 🛠️ Developer Tools & Platforms
-![VS Code](https://img.shields.io/badge/VS_Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
-![Linux Terminal](https://img.shields.io/badge/Terminal-%23212121.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-%23000000.svg?style=for-the-badge&logo=cpanel&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-%23D22128.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-%23000000.svg?style=for-the-badge&logo=composer&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-
----
-
-### ☁️ Cloud & CI/CD
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230f6acf.svg?style=for-the-badge&logo=digitalocean&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-
----
-
-<img src="https://streak-stats.demolab.com/?user=iqbolshoh&theme=radical&hide_border=true&date_format=%5BY.%5Dn.j&card_width=860&fire=EB5454&ring=58A6FF&stroke=1F6FEB&currStreakNum=EB5454&sideNums=1F6FEB&dates=1F6FEB" align="center" width="100%" />
-
-<div align="center">
-    <img alt="Iqbolshoh's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=iqbolshoh&bg_color=0D1117&color=1F6FEB&line=EB5454&point=58A6FF&hide_border=true&width=860&radius=8&theme=github-compact&area_color=1F6FEB&area=true&height=300" align="center" width="100%" />
-</div>
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=iqbolshoh&show_icons=true&theme=radical" alt="GitHub Stats" width="100%">
-
-## 🏆 GitHub Trophy
-
-<img src="https://github-profile-trophy-nu.vercel.app/?username=iqbolshoh&theme=radical&column=4" alt="GitHub Trophy" width="100%" />
-
-## 📈 Top Languages
-
-<div style="display: flex; justify-content: space-between; align-items: center;">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iqbolshoh&layout=compact&theme=radical" alt="Coding Stats" width="47.5%">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=iqbolshoh&layout=compact&theme=radical" alt="Top Languages" width="50%">
 </div>
