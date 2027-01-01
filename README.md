@@ -101,7 +101,7 @@ Real products, live in production. Click and try them.
 
 ## 📬 Connect with Me
 
-💬 Happy to talk about tech, products and new ideas. Reach me on any of these:
+💬 I love meeting new people and talking about tech, business and creative ideas. You can reach me on any of these platforms:
 
 <div align="center">
 
